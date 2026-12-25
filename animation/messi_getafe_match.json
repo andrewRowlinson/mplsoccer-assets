@@ -1,0 +1,372 @@
+{
+ "id": 20070418,
+ "home_team_score": 5,
+ "away_team_score": 2,
+ "date_time": "2007-04-18T19:00:00Z",
+ "stadium": {
+  "name": "Camp Nou",
+  "city": "Barcelona"
+ },
+ "home_team": {
+  "id": 1,
+  "name": "FC Barcelona",
+  "short_name": "Barcelona",
+  "acronym": "BAR"
+ },
+ "home_team_kit": {
+  "jersey_color": "#17409f",
+  "number_color": "#ffffff"
+ },
+ "away_team": {
+  "id": 2,
+  "name": "Getafe CF",
+  "short_name": "Getafe",
+  "acronym": "GET"
+ },
+ "away_team_kit": {
+  "jersey_color": "#c4e04a",
+  "number_color": "#1b2a4a"
+ },
+ "match_periods": [
+  {
+   "period": 1,
+   "name": "period_1",
+   "start_frame": 41500,
+   "end_frame": 41860
+  }
+ ],
+ "pitch_length": 105,
+ "pitch_width": 68,
+ "players": [
+  {
+   "id": 101,
+   "number": 25,
+   "short_name": "Jorquera",
+   "first_name": "",
+   "last_name": "Jorquera",
+   "team_id": 1,
+   "player_role": {
+    "id": 0,
+    "name": "Goalkeeper",
+    "acronym": "GK",
+    "position_group": "Other"
+   },
+   "trackable_object": 101
+  },
+  {
+   "id": 102,
+   "number": 5,
+   "short_name": "Puyol",
+   "first_name": "",
+   "last_name": "Puyol",
+   "team_id": 1,
+   "player_role": {
+    "id": 0,
+    "name": "RCB",
+    "acronym": "RCB",
+    "position_group": "Central Defender"
+   },
+   "trackable_object": 102
+  },
+  {
+   "id": 103,
+   "number": 4,
+   "short_name": "Márquez",
+   "first_name": "",
+   "last_name": "Márquez",
+   "team_id": 1,
+   "player_role": {
+    "id": 0,
+    "name": "LCB",
+    "acronym": "LCB",
+    "position_group": "Central Defender"
+   },
+   "trackable_object": 103
+  },
+  {
+   "id": 104,
+   "number": 12,
+   "short_name": "Van Bronckhorst",
+   "first_name": "",
+   "last_name": "Van Bronckhorst",
+   "team_id": 1,
+   "player_role": {
+    "id": 0,
+    "name": "LB",
+    "acronym": "LB",
+    "position_group": "Full Back"
+   },
+   "trackable_object": 104
+  },
+  {
+   "id": 105,
+   "number": 11,
+   "short_name": "Zambrotta",
+   "first_name": "",
+   "last_name": "Zambrotta",
+   "team_id": 1,
+   "player_role": {
+    "id": 0,
+    "name": "RB",
+    "acronym": "RB",
+    "position_group": "Full Back"
+   },
+   "trackable_object": 105
+  },
+  {
+   "id": 106,
+   "number": 6,
+   "short_name": "Xavi",
+   "first_name": "",
+   "last_name": "Xavi",
+   "team_id": 1,
+   "player_role": {
+    "id": 0,
+    "name": "RM",
+    "acronym": "RM",
+    "position_group": "Midfield"
+   },
+   "trackable_object": 106
+  },
+  {
+   "id": 107,
+   "number": 20,
+   "short_name": "Deco",
+   "first_name": "",
+   "last_name": "Deco",
+   "team_id": 1,
+   "player_role": {
+    "id": 0,
+    "name": "DM",
+    "acronym": "DM",
+    "position_group": "Midfield"
+   },
+   "trackable_object": 107
+  },
+  {
+   "id": 108,
+   "number": 24,
+   "short_name": "Iniesta",
+   "first_name": "",
+   "last_name": "Iniesta",
+   "team_id": 1,
+   "player_role": {
+    "id": 0,
+    "name": "LM",
+    "acronym": "LM",
+    "position_group": "Midfield"
+   },
+   "trackable_object": 108
+  },
+  {
+   "id": 109,
+   "number": 19,
+   "short_name": "Messi",
+   "first_name": "",
+   "last_name": "Messi",
+   "team_id": 1,
+   "player_role": {
+    "id": 0,
+    "name": "RW",
+    "acronym": "RW",
+    "position_group": "Wide Attacker"
+   },
+   "trackable_object": 109
+  },
+  {
+   "id": 110,
+   "number": 9,
+   "short_name": "Eto'o",
+   "first_name": "",
+   "last_name": "Eto'o",
+   "team_id": 1,
+   "player_role": {
+    "id": 0,
+    "name": "CF",
+    "acronym": "CF",
+    "position_group": "Center Forward"
+   },
+   "trackable_object": 110
+  },
+  {
+   "id": 111,
+   "number": 7,
+   "short_name": "Gudjohnsen",
+   "first_name": "",
+   "last_name": "Gudjohnsen",
+   "team_id": 1,
+   "player_role": {
+    "id": 0,
+    "name": "LW",
+    "acronym": "LW",
+    "position_group": "Wide Attacker"
+   },
+   "trackable_object": 111
+  },
+  {
+   "id": 201,
+   "number": 1,
+   "short_name": "Luis García",
+   "first_name": "",
+   "last_name": "Luis García",
+   "team_id": 2,
+   "player_role": {
+    "id": 0,
+    "name": "Goalkeeper",
+    "acronym": "GK",
+    "position_group": "Other"
+   },
+   "trackable_object": 201
+  },
+  {
+   "id": 202,
+   "number": 21,
+   "short_name": "Cortés",
+   "first_name": "",
+   "last_name": "Cortés",
+   "team_id": 2,
+   "player_role": {
+    "id": 0,
+    "name": "RB",
+    "acronym": "RB",
+    "position_group": "Full Back"
+   },
+   "trackable_object": 202
+  },
+  {
+   "id": 203,
+   "number": 4,
+   "short_name": "Belenguer",
+   "first_name": "",
+   "last_name": "Belenguer",
+   "team_id": 2,
+   "player_role": {
+    "id": 0,
+    "name": "RCB",
+    "acronym": "RCB",
+    "position_group": "Central Defender"
+   },
+   "trackable_object": 203
+  },
+  {
+   "id": 204,
+   "number": 20,
+   "short_name": "Alexis",
+   "first_name": "",
+   "last_name": "Alexis",
+   "team_id": 2,
+   "player_role": {
+    "id": 0,
+    "name": "LCB",
+    "acronym": "LCB",
+    "position_group": "Central Defender"
+   },
+   "trackable_object": 204
+  },
+  {
+   "id": 205,
+   "number": 3,
+   "short_name": "Paredes",
+   "first_name": "",
+   "last_name": "Paredes",
+   "team_id": 2,
+   "player_role": {
+    "id": 0,
+    "name": "LB",
+    "acronym": "LB",
+    "position_group": "Full Back"
+   },
+   "trackable_object": 205
+  },
+  {
+   "id": 206,
+   "number": 15,
+   "short_name": "Nacho",
+   "first_name": "",
+   "last_name": "Nacho",
+   "team_id": 2,
+   "player_role": {
+    "id": 0,
+    "name": "LM",
+    "acronym": "LM",
+    "position_group": "Midfield"
+   },
+   "trackable_object": 206
+  },
+  {
+   "id": 207,
+   "number": 6,
+   "short_name": "Celestini",
+   "first_name": "",
+   "last_name": "Celestini",
+   "team_id": 2,
+   "player_role": {
+    "id": 0,
+    "name": "LCM",
+    "acronym": "LCM",
+    "position_group": "Midfield"
+   },
+   "trackable_object": 207
+  },
+  {
+   "id": 208,
+   "number": 22,
+   "short_name": "Casquero",
+   "first_name": "",
+   "last_name": "Casquero",
+   "team_id": 2,
+   "player_role": {
+    "id": 0,
+    "name": "RCM",
+    "acronym": "RCM",
+    "position_group": "Midfield"
+   },
+   "trackable_object": 208
+  },
+  {
+   "id": 209,
+   "number": 7,
+   "short_name": "Cotelo",
+   "first_name": "",
+   "last_name": "Cotelo",
+   "team_id": 2,
+   "player_role": {
+    "id": 0,
+    "name": "RM",
+    "acronym": "RM",
+    "position_group": "Midfield"
+   },
+   "trackable_object": 209
+  },
+  {
+   "id": 210,
+   "number": 24,
+   "short_name": "Aguilar",
+   "first_name": "",
+   "last_name": "Aguilar",
+   "team_id": 2,
+   "player_role": {
+    "id": 0,
+    "name": "AM",
+    "acronym": "AM",
+    "position_group": "Midfield"
+   },
+   "trackable_object": 210
+  },
+  {
+   "id": 211,
+   "number": 14,
+   "short_name": "Manu",
+   "first_name": "",
+   "last_name": "Manu",
+   "team_id": 2,
+   "player_role": {
+    "id": 0,
+    "name": "CF",
+    "acronym": "CF",
+    "position_group": "Center Forward"
+   },
+   "trackable_object": 211
+  }
+ ]
+}
